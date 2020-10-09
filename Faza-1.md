@@ -1,6 +1,6 @@
 ### **Uradjeno:**
 
-Kreirao sam pistolj i metak otprilike kako bi trebalo da izgledaju
+Kreirani su pistolj i metak, otprilike kako bi trebalo da izgledaju
 
 ### **Plan za sledecu fazu:**
 
