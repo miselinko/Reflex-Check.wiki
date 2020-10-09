@@ -1,6 +1,6 @@
 ### **Uradjeno:**
 
-Kompleksniji model mete, animacija kada dodje do sudara mete i metka
+Kompleksniji model mete, animacija sudara mete i metka
 
 ### **Plan za sledecu fazu:**
 
