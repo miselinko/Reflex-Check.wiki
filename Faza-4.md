@@ -1,6 +1,6 @@
 ### **Uradjeno:**
 
-Ubacio sam tekst, sredio sudar metka i prepreke
+Ubacio sam tekst, sredio sudar metka i mete
 
 ### **Plan za sledecu fazu:**
 
